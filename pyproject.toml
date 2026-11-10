@@ -6,5 +6,6 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "google-adk>=2.13.0",
+    "langchain-tavily>=0.2.18",
     "litellm>=1.108.1",
 ]
